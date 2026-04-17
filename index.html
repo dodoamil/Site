@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
@@ -27,7 +27,7 @@
             <a href="#depoimentos">Depoimentos</a>
             <a href="#contato">Contato</a>
         </nav>
-        <a href="#contato" class="btn-primary">Agendar Consulta</a>
+        <div class="header-actions" style="display: flex; align-items: center; gap: 15px;"><a href="https://www.instagram.com/mariannecordeiropodologa/" target="_blank" aria-label="Instagram" style="color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/5511995076625" target="_blank" aria-label="WhatsApp" style="color: var(--primary-color); font-size: 1.5rem; transition: var(--transition);"><i class="fa-brands fa-whatsapp"></i></a><a href="#contato" class="btn-primary">Agendar Consulta</a></div>
     </header>
 
     <!-- Hero Section -->
@@ -94,6 +94,9 @@
         <div class="testimonial-slider" id="reviewsSlider">
             <!-- Evaluacoes injetadas pelo script.js -->
         </div>
+        <div style="margin-top: 40px;">
+            <a href="https://search.google.com/local/writereview?placeid=ChIJv9q2q6JbzpQRr9i58e3otmU" target="_blank" class="btn-primary" style="background: #fff; color: #4285F4; border: 2px solid #4285F4; box-shadow: none; font-weight: 700;"><i class="fa-brands fa-google" style="margin-right: 8px;"></i>Deixe sua Avaliação</a>
+        </div>
     </section>
 
     <!-- Contato e Footer -->
@@ -107,7 +110,11 @@
                 </div>
                 <div class="info-item">
                     <i class="fa-brands fa-whatsapp"></i>
-                    <p>(11) 99507-6625</p>
+                    <p><a href="https://wa.me/5511995076625" target="_blank" style="color: inherit; text-decoration: none;">(11) 99507-6625</a></p>
+                </div>
+                <div class="info-item">
+                    <i class="fa-brands fa-instagram"></i>
+                    <p><a href="https://www.instagram.com/mariannecordeiropodologa/" target="_blank" style="color: inherit; text-decoration: none;">@mariannecordeiropodologa</a></p>
                 </div>
                 <div class="info-item">
                     <i class="fa-solid fa-envelope"></i>
@@ -116,10 +123,10 @@
             </div>
             <div class="contact-form">
                 <h2>Agende sua consulta</h2>
-                <form>
-                    <input type="text" placeholder="Seu Nome" required>
-                    <input type="tel" placeholder="Seu Telefone" required>
-                    <button class="btn-primary" type="button">Enviar Mensagem via WhatsApp</button>
+                <form id="contactForm">
+                    <input type="text" id="nomeCliente" placeholder="Seu Nome" required>
+                    <input type="tel" id="telefoneCliente" placeholder="Seu Telefone" required>
+                    <button class="btn-primary" type="submit">Enviar Mensagem via WhatsApp</button>
                 </form>
             </div>
         </div>
@@ -128,7 +135,16 @@
         </div>
     </footer>
 
+    
+    <div id="map" style="display:none;"></div>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCYWX6AwYZOc0bCxkTp7waIeIHI4L2zN48&libraries=places&callback=initReviews" async defer></script>
     <script src="js/script.js"></script>
 </body>
 
 </html>
+
+
+
+
+
+
